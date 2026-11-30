@@ -21,6 +21,7 @@
   <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
   <script src="review-pick.js"></script>
   <link rel="stylesheet" href="extras.css">
+  <link rel="stylesheet" href="cards.css">
   <style>
     *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 
@@ -1450,6 +1451,7 @@
       <button data-page="reading" class="private-only">Reading</button>
       <button data-page="problem" class="private-only">Problems</button>
       <button data-page="later" class="private-only">Later</button>
+      <button data-page="cards" class="private-only">Cards</button>
       <button data-page="inbox" class="private-only">Inbox</button>
       <div class="nav-spacer"></div>
       <span class="private-badge" id="privateBadge">Private Mode</span>
@@ -1679,6 +1681,18 @@
         </div>
       </div>
       <div id="laterBody"></div>
+    </div>
+
+    <!-- ═══════════════ CARDS (private) ═══════════════ -->
+    <div class="page" id="page-cards">
+      <div class="page-sig" data-page="home"><img src="illustration.png" alt=""><span>Unwind · charlesshen</span></div>
+      <div class="page-header">
+        <div>
+          <h1 class="page-title">Cards</h1>
+          <p class="page-subtitle" id="cardsSubtitle">圖卡</p>
+        </div>
+      </div>
+      <div id="cardsBody"></div>
     </div>
 
     <!-- ═══════════════ NEWSLETTER INBOX (private) ═══════════════ -->
@@ -3332,6 +3346,7 @@ streamTextarea.addEventListener('drop', (e) => {
 })();
 </script>
 <script src="extras.js"></script>
+<script src="cards.js"></script>
 <script src="pwa.js"></script>
 <script>
 /* ── tangle → particle sphere background (theme-aware) ── */
